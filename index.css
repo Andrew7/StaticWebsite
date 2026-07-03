@@ -1,0 +1,27 @@
+
+/* Universal */
+body {
+    background-color: lightblue;
+    text-align: center;
+}
+
+/* hierarchy of elements */
+
+h1 {
+    margin: 25px;
+    background-color: rgb(218, 127, 24);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 5px;
+}
+
+h2 {
+    color: wheat;
+    background-color: color-mix(in srgb, red 30%, blue 70%);
+    font-style: italic;
+}
+
+p {
+    font-family: 'Times New Roman', Times, serif;
+    color: darkblue;
+}
+
